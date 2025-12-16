@@ -1,0 +1,307 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    resize: none;
+    text-decoration: none;
+    color: black;
+}
+
+
+.logo{
+    border: solid 5px darkblue;
+    padding: 10px;
+  }
+
+
+.names{
+    display: flex;
+    gap: 10px;
+}
+
+.right-c form{
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 380px;
+}
+
+
+.right-c form  input,  .right-c form  textarea{
+    width: 100%;
+    height: 35px;
+}
+
+.right-c form  textarea{
+    height: 60px;
+}
+
+
+header
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav{
+    margin-top: 20px;
+}
+nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+nav a{
+    text-decoration: none;
+}
+
+nav a:hover{
+    color: red;
+    cursor: pointer;
+}
+
+
+
+.lineburger{
+    width: 40px;
+    height: 4px;
+    background-color: black;
+    border-radius: 10px;
+
+}
+
+.burger{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    display: none;
+    position: fixed;
+    z-index: 100;
+    top: 10px;
+    right: 10px;
+}
+
+#chek{
+    display: none;
+}
+#chek:checked ~ nav{
+    display: flex;
+   
+}
+#chek:checked + label .burger .lineburger:nth-child(2){
+    display: none;
+}
+#chek:checked + label .burger .lineburger:nth-child(1){
+    transform: rotate(45deg) translate(7px);
+    transition: 0.5s;
+}
+#chek:checked + label .burger .lineburger:nth-child(3){
+      transform: rotate(-45deg) translate(5px);
+      transition: 0.5s;
+}
+#chek:checked ~ nav ul{
+    display: flex;
+    flex-direction: column;
+        align-items: center;
+        width: 100%;
+        padding: 30px;
+   
+   
+}
+
+#chek:checked ~ nav{
+     position: absolute;
+    top: 50px;
+    right: 20px;
+    background-color: aliceblue;
+    width: 300px;
+    z-index: 5;
+    display: flex;
+
+}
+
+#site-footer {
+    background: #1b2f6b;
+    height: 100vh;
+    color: #fff;
+    position: relative;
+    font-family: Arial, sans-serif;
+  }
+  
+  .footer-container {
+    width: 70%;
+    margin: auto;
+    padding-top: 10vh;
+    text-align: center;
+  }
+  
+  .footer-container h2 {
+    font-size: 4vh;
+    margin-bottom: 5vh;
+    letter-spacing: 2px;
+  }
+  
+  .contact-form {
+    width: 100%;
+  }
+  
+  .row {
+    display: flex;
+    gap: 3vh;
+  }
+  
+  .field {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    margin-bottom: 4vh;
+    text-align: left;
+  }
+  
+  .field.full {
+    width: 100%;
+  }
+  
+  label {
+    font-size: 1.8vh;
+    margin-bottom: 1vh;
+  }
+  
+  input, textarea {
+    background: transparent;
+    border: none;
+    border-bottom: 0.2vh solid #fff;
+    height: 5vh;
+    color: #fff;
+    font-size: 1.8vh;
+  }
+  
+  textarea {
+    height: 15vh;
+    resize: none;
+  }
+  
+  button {
+    margin-top: 3vh;
+    background: transparent;
+    background-color: red;
+    border: 0.2vh solid red;
+    color: #fff;
+    padding: 1.5vh 5vh;
+    font-size: 2vh;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  button:hover {
+    background: darkblue;
+    border: darkblue;
+    color: white;
+  }
+  
+  .footer-info {
+    margin-top: 6vh;
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.6vh;
+  }
+  
+  
+  .copyright {
+    margin-top: 4vh;
+    font-size: 1.4vh;
+  }
+  
+  .socials {
+    position: fixed;
+    right: 3vh;
+    top: 30vh;
+    display: flex;
+    flex-direction: column;
+    gap: 3vh;
+  }
+  
+  .socials a {
+    color: #000;
+    width: 4vh;
+    height: 4vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 50%;
+  }
+
+  .maint{
+    margin-left: 700px;
+    margin-top: 3vh;
+    background-color: red;
+    border: 0.2vh solid red;
+    color: #fff;
+    padding: 1.5vh 5vh;
+    font-size: 2vh;
+    cursor: pointer;
+  }
+  footer label, h2{
+    color: white;
+  }
+
+  .h2{
+    color: darkblue;
+  }
+  .copyright{
+    color: white;
+  }
+  .foot-p{
+    color: white;
+  }
+  
+
+
+@media screen and (max-width: 750px){
+    nav{
+        display: none;
+    }
+    .burger{
+        display: flex;
+    }
+}
+
+
+@media screen and (max-width: 450px){
+.right form {
+    width: 300px;
+    min-width: 300px;
+}
+
+
+}
+
+
+
+
+
+@media screen and (max-width: 400px){
+    .right {
+        width: 300px;
+        min-width: 300px;
+    }
+    .left{
+         width: 300px;
+        min-width: 300px;
+    }
+    .contact{
+        width: 250px;
+        min-width: 250px;
+    }
+    .right form {
+        width: 250px;
+        min-width: 250px;
+    }
+
+
+}

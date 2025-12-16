@@ -1,0 +1,193 @@
+main {
+  width: 100%;
+  min-height: 50vh;
+  background-image: url(https://static.wixstatic.com/media/ea71bb_2bdcbb994c35448badeda095ac476415~mv2_d_6000_1972_s_2.jpg/v1/fill/w_843,h_534,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/ea71bb_2bdcbb994c35448badeda095ac476415~mv2_d_6000_1972_s_2.jpg);
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 50px;
+  padding: 40px 16px;
+  box-sizing: border-box;
+}
+
+
+header {
+  margin-top: 30px;
+  margin-left: -553px;
+  gap: 250px;
+}
+
+.child {
+  padding: 30px;
+  width: 50%;
+  max-width: 900px;
+  display: flex;
+  flex-direction: column;
+  gap: 300px;
+}
+
+
+.line {
+  width: 60px;
+  height: 3px;
+  background-color: darkblue;
+}
+
+.box1 {
+  width: 100%;
+  background-color: transparent;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.box1 .bchild {
+  flex-grow: 1;
+  min-width: 250px;
+  width: 50%;
+  min-height: 300px;
+  background-color: rgb(242, 242, 242);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bchild h2 {
+  font-size: 70px;
+  width: 100%;
+  text-align: center;
+  padding: 50px;
+  color: darkblue;
+  font-weight: 300;
+  line-height: 1.2;
+}
+
+
+.reasons {
+  margin-top: 200px;
+  width: 100%;
+  background-color: transparent;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 75px;
+  padding: 0 16px 80px;
+  box-sizing: border-box;
+}
+
+.reason1,
+.reason2,
+.reason3,
+.reason4,
+.reason5 {
+  width: 47%;
+  background-color: transparent;
+  font-size: 20px;
+}
+
+
+.h2 {
+  color: darkblue;
+}
+
+
+
+.copyright {
+  color: white;
+}
+
+.foot-p {
+  color: white;
+}
+
+footer {
+  margin-top: 50px;
+}
+
+
+
+
+
+@media screen and (max-width: 1200px) {
+
+
+  header {
+    margin-left: 0;
+    padding: 0 24px;
+    gap: 0;
+  }
+
+  main {
+    margin-top: 30px;
+    padding: 40px 24px;
+  }
+
+  .child {
+    width: 70%;
+    max-width: 900px;
+    gap: 160px;
+    padding: 20px;
+  }
+
+  .bchild h2 {
+    font-size: 48px;
+    padding: 30px;
+  }
+
+  .reasons {
+    margin-top: 120px;
+    padding: 0 24px 60px;
+  }
+}
+
+@media screen and (max-width: 800px) {
+
+  header {
+    margin-top: 20px;
+    padding: 0 16px;
+  }
+
+  main {
+    margin-top: 20px;
+    padding: 40px 16px;
+    min-height: 60vh;
+  }
+
+  .child {
+    width: 100%;
+    max-width: 100%;
+    gap: 60px;
+    padding: 0;
+  }
+
+  .box1 .bchild {
+    width: 100%;
+    min-height: auto;
+  }
+
+  .bchild h2 {
+    font-size: 32px;
+    padding: 20px;
+  }
+
+  .reasons {
+    margin-top: 60px;
+    padding: 0 16px 40px;
+    gap: 40px;
+  }
+
+  .reason1,
+  .reason2,
+  .reason3,
+  .reason4,
+  .reason5 {
+    width: 100%;
+    font-size: 18px;
+  }
+
+  footer {
+    margin-top: 40px;
+  }
+}

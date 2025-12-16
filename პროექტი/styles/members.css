@@ -1,0 +1,99 @@
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, sans-serif;
+    color: #111;
+}
+
+header{
+    margin-top: 30px;
+    margin-left: -553px;
+    gap: 250px;
+   }
+   
+.member-count {
+    border-bottom: 1px solid #222;
+    padding-bottom: 3px;
+    font-size: 13px;
+}
+
+.hero {
+    height: 40vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-inner {
+    max-width: 420px;
+    padding: 0 15px;
+}
+
+.hero-title {
+    font-weight: 400;
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.hero-text {
+    font-size: 13px;
+    color: #555;
+    margin: 0 0 22px;
+}
+
+.login-btn {
+    background: #d00000;
+    color: #fff;
+    border: none;
+    padding: 10px 40px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.login-btn:hover {
+    background: #b00000;
+}
+
+
+
+@media (max-width: 900px) {
+    .top-bar {
+        padding: 8px 20px;
+    }
+
+    .search-input {
+        min-width: 140px;
+    }
+}
+
+@media (max-width: 700px) {
+    .top-bar {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "left"
+            "center"
+            "right";
+        row-gap: 6px;
+        padding: 10px 16px;
+    }
+
+    .nav-right {
+        justify-self: flex-start;
+        flex-wrap: wrap;
+    }
+
+    .search-input {
+        min-width: 120px;
+    }
+
+    .hero {
+        height: auto;
+        padding: 40px 15px;
+    }
+
+    .hero-title {
+        font-size: 20px;
+    }
+
+    
+}
